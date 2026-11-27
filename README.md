@@ -21,7 +21,7 @@ I build practical AI and data applications, from leakage-aware model evaluation 
 | [Google ADK Multi-Agent Analyst](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Planner/executor/verifier agents with read-only MCP analytics tools |
 | [LeetCode Knowledge System](https://github.com/sachin2967/leetcode-knowledge-system) | Prerequisite graph, learner profiles, practice ranking and progressive hints |
 | [Verdict AI](https://github.com/sachin2967/verdict-ai) | Educational retrieval-augmented application over Indian legal texts; not legal advice |
-| [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic and attribute-based recommendation using a public dating-profile dataset |
+| [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic and attribute-based recommendation using a public dating-profile dataset ([hosted demo](https://personamatch.streamlit.app/)) |
 
 ### Research & Software Engineering
 
@@ -32,7 +32,7 @@ I build practical AI and data applications, from leakage-aware model evaluation 
 - [Student Performance Prediction](https://github.com/sachin2967/student-performance-prediction) — UCI student classification experiment.
 - [Least-Squares MNIST](https://github.com/sachin2967/least-squares-mnist) — from-scratch least-squares baseline for digit classification.
 - [CryptoTrackr](https://github.com/sachin2967/CryptoTrackr-App) — React dashboard for crypto market data and historical charts.
-- [Browser Whiteboard](https://github.com/sachin2967/whiteboard) — browser canvas drawing, shape editing, undo/redo and PNG export.
+- [Browser Whiteboard](https://github.com/sachin2967/whiteboard) — browser canvas drawing, shape editing, undo/redo and PNG export ([live demo](https://whiteboard-mocha-alpha.vercel.app/)).
 - [Flask Portfolio Starter](https://github.com/sachin2967/flask-template) — Flask authentication, SQLAlchemy models and project CRUD.
 - [QuickSummary](https://github.com/sachin2967/QuickSummary-App) — Flask interface for hosted text summarization.
 - [TechNews](https://github.com/sachin2967/TECHNEWS-App) — Flask application for extracting and presenting headlines.
