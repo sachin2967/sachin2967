@@ -27,7 +27,7 @@ I build practical AI and data applications, from leakage-aware model evaluation 
 
 - [DP-Based UAV Charge Scheduling](https://github.com/sachin2967/DP-UAV-Charge-Scheduling) — dynamic programming for energy-aware UAV charging and detour decisions.
 - [Image Clustering](https://github.com/sachin2967/Image-Clustering) — CIFAR-10 clustering with ResNet and CLIP feature representations.
-- [Deep-ML](https://github.com/sachin2967/deep-ml) — hand-written machine-learning and mathematics solutions.
+- [Deep-ML](https://github.com/sachin2967/deep-ml) — hand-written machine-learning and mathematics solutions, with an [interactive portfolio](https://sachin2967.github.io/deep-ml/).
 - [Mumbai Rainfall Prediction](https://github.com/sachin2967/Mumbai-Rainfall-Prediction-MLvsDL) — classical ML versus neural-network baselines.
 - [Student Performance Prediction](https://github.com/sachin2967/student-performance-prediction) — UCI student classification experiment.
 - [Least-Squares MNIST](https://github.com/sachin2967/least-squares-mnist) — from-scratch least-squares baseline for digit classification.
