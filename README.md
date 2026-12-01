@@ -15,7 +15,7 @@ M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 
 | Project | Highlights |
 | --- | --- |
-| [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Real ULB card-fraud data (0.12% base rate), chronological split, validation-only threshold selection; test AP 0.71 vs 0.0012 baseline. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
+| [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Real ULB card-fraud data (0.12% prevalence), chronological split, and validation-only threshold selection. Test average precision was 0.743 for tuned LightGBM and 0.708 for the logistic regression baseline. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
 | [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | PSI, KS, Wasserstein, chi-square and missingness checks; controlled drift experiments; consumes the fraud service's prediction exports. |
 | [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist, temporal holdout and rolling validation, Cox survival analysis. |
 
