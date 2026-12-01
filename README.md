@@ -1,54 +1,61 @@
 # Hi, I'm Sachin Yadav 👋
 
-**Data Scientist | Applied Machine Learning | ML Engineering | LLM Applications**
+**Data Scientist · Applied ML · ML Engineering · LLM Applications**
 
-I build practical AI and data applications, from leakage-aware model evaluation and reliable APIs to model monitoring and agentic analytics. I studied at **IIT Kharagpur**.
+I build machine-learning systems that hold up outside a notebook: leakage-aware evaluation,
+honest metrics on imbalanced data, durable scoring APIs and drift monitoring. I'm especially
+interested in risk and fraud problems in financial services.
+M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 
-## Featured projects
+## Featured work
 
-### Applied ML & Data Science
+### Risk, fraud & monitoring
 
-| Project | What it demonstrates |
+| Project | Highlights |
 | --- | --- |
-| [Fraud Risk Scoring Pipeline](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Chronological fraud evaluation, durable scoring API, idempotency, delayed-label workflow and monitoring exports |
-| [Seller Quality Intelligence](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace features, temporal validation, rolling studies and survival analysis |
-| [Model Monitoring & Drift Platform](https://github.com/sachin2967/model-monitoring-drift-platform) | PSI, KS, Wasserstein, categorical and missingness checks with controlled experiments |
+| [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Real ULB card-fraud data (0.12% base rate), chronological split, validation-only threshold selection; test AP 0.71 vs 0.0012 baseline. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
+| [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | PSI, KS, Wasserstein, chi-square and missingness checks; controlled drift experiments; consumes the fraud service's prediction exports. |
+| [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist, temporal holdout and rolling validation, Cox survival analysis. |
 
-### LLMs, Agents & Intelligent Applications
+### LLMs, agents & recommendation
 
-| Project | What it demonstrates |
+| Project | Highlights |
 | --- | --- |
-| [Google ADK Multi-Agent Analyst](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Planner/executor/verifier agents with read-only MCP analytics tools |
-| [LeetCode Knowledge System](https://github.com/sachin2967/leetcode-knowledge-system) | Prerequisite graph, learner profiles, practice ranking and progressive hints |
-| [Verdict AI](https://github.com/sachin2967/verdict-ai) | Educational retrieval-augmented application over Indian legal texts; not legal advice |
-| [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic and attribute-based recommendation using a public dating-profile dataset ([hosted demo](https://personamatch.streamlit.app/)) |
+| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Planner / executor / verifier agents over read-only, parameterized MCP analytics tools; frozen question set for evaluation. |
+| [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, explainable practice ranking evaluated with NDCG, and guarded Socratic hints. |
+| [Verdict AI](https://github.com/sachin2967/verdict-ai) | Retrieval-augmented Q&A over Indian statute texts with page-level citations (educational, not legal advice). |
+| [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic + lifestyle recommender with feedback re-ranking ([hosted demo](https://personamatch.streamlit.app/)). |
 
-### Research & Software Engineering
+### Research
 
-- [DP-Based UAV Charge Scheduling](https://github.com/sachin2967/DP-UAV-Charge-Scheduling) — dynamic programming for energy-aware UAV charging and detour decisions.
-- [Image Clustering](https://github.com/sachin2967/Image-Clustering) — CIFAR-10 clustering with ResNet and CLIP feature representations.
-- [Deep-ML](https://github.com/sachin2967/deep-ml) — hand-written machine-learning and mathematics solutions, with an [interactive portfolio](https://sachin2967.github.io/deep-ml/).
-- [Mumbai Rainfall Prediction](https://github.com/sachin2967/Mumbai-Rainfall-Prediction-MLvsDL) — classical ML versus neural-network baselines.
-- [Student Performance Prediction](https://github.com/sachin2967/student-performance-prediction) — UCI student classification experiment.
-- [Least-Squares MNIST](https://github.com/sachin2967/least-squares-mnist) — from-scratch least-squares baseline for digit classification.
-- [CryptoTrackr](https://github.com/sachin2967/CryptoTrackr-App) — React dashboard for crypto market data and historical charts.
-- [Browser Whiteboard](https://github.com/sachin2967/whiteboard) — browser canvas drawing, shape editing, undo/redo and PNG export ([live demo](https://whiteboard-mocha-alpha.vercel.app/)).
-- [Flask Portfolio Starter](https://github.com/sachin2967/flask-template) — Flask authentication, SQLAlchemy models and project CRUD.
-- [QuickSummary](https://github.com/sachin2967/QuickSummary-App) — Flask interface for hosted text summarization.
-- [TechNews](https://github.com/sachin2967/TECHNEWS-App) — Flask application for extracting and presenting headlines.
+- [**DP-Based UAV Charge Scheduling**](https://github.com/sachin2967/DP-UAV-Charge-Scheduling): C++ reference implementation for the co-authored manuscript *"DP-based Charge Scheduling and Detouring for Minimum Energy RT Fixed-route UAV Missions"*, with scripts that reproduce its experiments.
 
-## Technologies
+### Smaller ML studies
 
-- **Languages:** Python, C++, JavaScript
-- **ML & Data:** scikit-learn, LightGBM, pandas, NumPy, PyTorch, Sentence Transformers
-- **Backend & APIs:** FastAPI, Flask, SQLAlchemy, REST, SQLite
-- **LLM & Agents:** Google ADK, MCP, LangChain, retrieval-augmented generation
-- **Frontend & Delivery:** React, Streamlit, Docker, GitHub Actions
+- [Image Clustering](https://github.com/sachin2967/Image-Clustering): K-Means / GMM on CIFAR-10 with ResNet-50 vs CLIP features.
+- [Deep-ML](https://github.com/sachin2967/deep-ml): hand-written ML and linear-algebra solutions ([interactive site](https://sachin2967.github.io/deep-ml/)).
+- [Mumbai Rainfall Prediction](https://github.com/sachin2967/Mumbai-Rainfall-Prediction-MLvsDL): classical ML vs an MLP for next-day rain, with imbalance-aware metrics.
+- [Student Performance Prediction](https://github.com/sachin2967/student-performance-prediction) · [Least-Squares MNIST](https://github.com/sachin2967/least-squares-mnist)
 
-## Engineering approach
+<details>
+<summary>Earlier web projects (2023)</summary>
 
-I value reproducible data preparation, leakage-aware validation, meaningful baselines, automated tests, maintainable interfaces and transparent limitations. My repositories include research prototypes and portfolio applications; each README documents its datasets, evaluation scope and known limitations.
+[CryptoTrackr](https://github.com/sachin2967/CryptoTrackr-App) (React) ·
+[Browser Whiteboard](https://github.com/sachin2967/whiteboard) ([demo](https://whiteboard-mocha-alpha.vercel.app/)) ·
+[Flask Portfolio Starter](https://github.com/sachin2967/flask-template) ·
+[QuickSummary](https://github.com/sachin2967/QuickSummary-App) ·
+[TechNews](https://github.com/sachin2967/TECHNEWS-App)
 
-## Explore
+</details>
 
-- [All public repositories](https://github.com/sachin2967?tab=repositories)
+## Toolkit
+
+**Languages:** Python, SQL, C++ · **ML:** scikit-learn, LightGBM, PyTorch, lifelines, Sentence-Transformers ·
+**Serving & data:** FastAPI, SQLite, pandas, Docker, GitHub Actions · **LLMs:** Google ADK, MCP, LangChain, RAG ·
+**Apps:** Streamlit, Flask
+
+## How I work
+
+Freeze the evaluation before tuning, compare against simple baselines, report metrics that
+fit the base rate, test the failure paths, and write down what a result does **not** show.
+Every featured README states its data, evaluation scope and limitations.
