@@ -33,6 +33,7 @@ M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 ### Smaller ML studies
 
 - [Image Clustering](https://github.com/sachin2967/Image-Clustering): K-Means / GMM on CIFAR-10 with ResNet-50 vs CLIP features.
+- [Deep-ML Solutions](https://github.com/sachin2967/deep-ml): my solutions to ML, math and SQL problems on [deep-ml.com](https://www.deep-ml.com), synced automatically as I solve them.
 - [Mumbai Rainfall Prediction](https://github.com/sachin2967/Mumbai-Rainfall-Prediction-MLvsDL): classical ML vs an MLP for next-day rain, with imbalance-aware metrics.
 - [Student Performance Prediction](https://github.com/sachin2967/student-performance-prediction) · [Least-Squares MNIST](https://github.com/sachin2967/least-squares-mnist)
 
