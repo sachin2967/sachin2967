@@ -1,11 +1,8 @@
-# Hi, I'm Sachin Yadav 👋
+# Hi, I'm Sachin Yadav
 
 **Data Scientist · Applied ML · ML Engineering · LLM Applications**
 
-I build machine-learning systems that hold up outside a notebook: leakage-aware evaluation,
-honest metrics on imbalanced data, durable scoring APIs and drift monitoring. I'm especially
-interested in risk and fraud problems in financial services.
-M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
+I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scoring, model monitoring, and testing models on data from later time periods. I completed my B.Tech and M.Tech at **IIT Kharagpur**, where my thesis focused on UAV mission planning.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square)](https://sachinyadav.me/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/sachinjyadav) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/sachin2967/)
 
@@ -16,14 +13,14 @@ M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 | Project | Highlights |
 | --- | --- |
 | [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Real ULB card-fraud data (0.12% prevalence), chronological split, and validation-only threshold selection. Test average precision was 0.743 for tuned LightGBM and 0.708 for the logistic regression baseline. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
-| [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | PSI, KS, Wasserstein, chi-square and missingness checks; controlled drift experiments; consumes the fraud service's prediction exports. |
+| [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | Tests drift and missingness checks on simulated shifts. The platform also reads prediction exports from the fraud scoring service. |
 | [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist, temporal holdout and rolling validation, Cox survival analysis. |
 
 ### LLMs, agents & recommendation
 
 | Project | Highlights |
 | --- | --- |
-| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Planner / executor / verifier agents over read-only, parameterized MCP analytics tools; frozen question set for evaluation. |
+| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Three agents plan queries, call read-only MCP tools, and check answers. I evaluated them on a fixed set of commerce questions. |
 | [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, explainable practice ranking evaluated with NDCG, and guarded Socratic hints. |
 | [Verdict AI](https://github.com/sachin2967/verdict-ai) | Retrieval-augmented Q&A over Indian statute texts with page-level citations (educational, not legal advice). |
 | [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic + lifestyle recommender with feedback re-ranking ([hosted demo](https://personamatch.streamlit.app/)). |
@@ -55,9 +52,3 @@ M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 **Languages:** Python, SQL, C++ · **ML:** scikit-learn, LightGBM, PyTorch, lifelines, Sentence-Transformers ·
 **Serving & data:** FastAPI, SQLite, pandas, Docker, GitHub Actions · **LLMs:** Google ADK, MCP, LangChain, RAG ·
 **Apps:** Streamlit, Flask
-
-## How I work
-
-Freeze the evaluation before tuning, compare against simple baselines, report metrics that
-fit the base rate, test the failure paths, and write down what a result does **not** show.
-Every featured README states its data, evaluation scope and limitations.
