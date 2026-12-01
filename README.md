@@ -7,6 +7,8 @@ honest metrics on imbalanced data, durable scoring APIs and drift monitoring. I'
 interested in risk and fraud problems in financial services.
 M.Tech + B.Tech (dual degree) in AI/ML applications from **IIT Kharagpur**.
 
+[Website](https://sachin2967.github.io) · [LeetCode](https://leetcode.com/u/sachin2967/) · [GitHub](https://github.com/sachin2967)
+
 ## Featured work
 
 ### Risk, fraud & monitoring
