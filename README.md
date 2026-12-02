@@ -12,7 +12,7 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 
 | Project | Highlights |
 | --- | --- |
-| [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Real ULB card-fraud data (0.12% prevalence), chronological split, and validation-only threshold selection. Test average precision was 0.743 for tuned LightGBM and 0.708 for the logistic regression baseline. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
+| [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Historical ULB/Worldline card-fraud data with a chronological split and validation-selected thresholds. On a previously inspected test window with 0.12% fraud prevalence, average precision was 0.743 for tuned LightGBM and 0.708 for logistic regression. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
 | [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | Tests drift and missingness checks on simulated shifts. The platform also reads prediction exports from the fraud scoring service. |
 | [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist, temporal holdout and rolling validation, Cox survival analysis. |
 
@@ -20,9 +20,9 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 
 | Project | Highlights |
 | --- | --- |
-| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Three agents plan queries, call read-only MCP tools, and check answers. I evaluated them on a fixed set of commerce questions. |
-| [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, explainable practice ranking evaluated with NDCG, and guarded Socratic hints. |
-| [Verdict AI](https://github.com/sachin2967/verdict-ai) | Retrieval-augmented Q&A over Indian statute texts with page-level citations (educational, not legal advice). |
+| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Three agents plan queries, use read-only MCP tools, and check answers. In an offline check on a synthetic commerce database, tool outputs matched independently written SQL for 8 of 8 supported questions when given the expected arguments. |
+| [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, practice ranking checked on a small benchmark with supplied target concepts, and guarded Socratic hints. |
+| [Verdict AI](https://github.com/sachin2967/verdict-ai) | Educational retrieval-augmented Q&A over Indian legal texts using Flask, LangChain, FAISS, and Gemini. |
 | [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic + lifestyle recommender with feedback re-ranking ([hosted demo](https://personamatch.streamlit.app/)). |
 
 ### Research
