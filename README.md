@@ -27,6 +27,7 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 
 ### Research
 
+- **Peer-reviewed, ECRTS 2025:** [*A Multi-UAV Router and Scheduler for Executing Spatially Scattered Real-Time Tasks*](https://doi.org/10.4230/LIPIcs.ECRTS.2025.4). S. Mukherjee, **S. Yadav**, Y. A. Kumar, A. Sarkar. 37th Euromicro Conference on Real-Time Systems, LIPIcs 335.
 - [**DP-Based UAV Charge Scheduling**](https://github.com/sachin2967/DP-UAV-Charge-Scheduling): C++ reference implementation for the co-authored manuscript *"DP-based Charge Scheduling and Detouring for Minimum Energy RT Fixed-route UAV Missions"*, with scripts that reproduce its experiments.
 
 ### Smaller ML studies
