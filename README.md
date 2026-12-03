@@ -2,7 +2,7 @@
 
 **Data Scientist · Applied ML · ML Engineering · LLM Applications**
 
-I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scoring, model monitoring, and testing models on data from later time periods. I completed my B.Tech and M.Tech at **IIT Kharagpur**, where my thesis focused on UAV mission planning.
+I'm a data scientist at Bandhan Bank in Kolkata, where I work on credit-risk analytics (scorecards, vintage and roll-rate analysis) and built an internal RAG knowledge assistant on AWS. My portfolio projects focus on fraud scoring, model monitoring, and testing models on data from later time periods. I completed my B.Tech and M.Tech at **IIT Kharagpur**, where my thesis focused on UAV mission planning.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square)](https://sachinyadav.me/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/sachinjyadav) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/sachin2967/)
 
