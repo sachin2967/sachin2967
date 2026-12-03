@@ -14,7 +14,7 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 | --- | --- |
 | [**Fraud Risk Scoring Pipeline**](https://github.com/sachin2967/fraud-risk-scoring-pipeline) | Historical ULB/Worldline card-fraud data with a chronological split and validation-selected thresholds. On a previously inspected test window with 0.12% fraud prevalence, average precision was 0.743 for tuned LightGBM and 0.708 for logistic regression. FastAPI service with an idempotent, restart-safe decision ledger and delayed labels. |
 | [**Model Monitoring & Drift Platform**](https://github.com/sachin2967/model-monitoring-drift-platform) | Tests drift and missingness checks on simulated shifts. The platform also reads prediction exports from the fraud scoring service. |
-| [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist, temporal holdout and rolling validation, Cox survival analysis. |
+| [**Seller Quality Intelligence**](https://github.com/sachin2967/seller-quality-intelligence) | Point-in-time marketplace risk features on Olist. 0.812 average precision against a 0.604 base rate on a later holdout, rolling validation and Cox survival analysis. **[Live demo](https://seller-quality-demo.onrender.com)** |
 
 ### LLMs, agents & recommendation
 
