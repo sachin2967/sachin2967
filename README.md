@@ -23,14 +23,15 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 | [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Three agents plan queries, use read-only MCP tools, and check answers. In an offline check on a synthetic commerce database, tool outputs matched independently written SQL for 8 of 8 supported questions when given the expected arguments. |
 | [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, practice ranking checked on a small benchmark with supplied target concepts, and guarded Socratic hints. |
 | [Verdict AI](https://github.com/sachin2967/verdict-ai) | Educational retrieval-augmented Q&A over Indian legal texts using Flask, LangChain, FAISS, and Gemini. |
-| [PersonaMatch](https://github.com/sachin2967/PersonaMatch) | Hybrid semantic + lifestyle recommender with feedback re-ranking ([hosted demo](https://personamatch.streamlit.app/)). |
 
 ### Research
 
 - **Peer-reviewed, ECRTS 2025:** [*A Multi-UAV Router and Scheduler for Executing Spatially Scattered Real-Time Tasks*](https://doi.org/10.4230/LIPIcs.ECRTS.2025.4). S. Mukherjee, **S. Yadav**, Y. A. Kumar, A. Sarkar. 37th Euromicro Conference on Real-Time Systems, LIPIcs 335.
 - [**DP-Based UAV Charge Scheduling**](https://github.com/sachin2967/DP-UAV-Charge-Scheduling): C++ reference implementation for the co-authored manuscript *"DP-based Charge Scheduling and Detouring for Minimum Energy RT Fixed-route UAV Missions"*, with scripts that reproduce its experiments.
 
-### Smaller ML studies
+### Supporting ML projects
+
+- [PersonaMatch](https://github.com/sachin2967/PersonaMatch) explores hybrid recommendation with feedback-based re-ranking.
 
 - [Image Clustering](https://github.com/sachin2967/Image-Clustering): K-Means / GMM on CIFAR-10 with ResNet-50 vs CLIP features.
 - [Deep-ML Solutions](https://github.com/sachin2967/deep-ml): my solutions to ML, math and SQL problems on [deep-ml.com](https://www.deep-ml.com), synced automatically as I solve them.
