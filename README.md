@@ -20,7 +20,7 @@ I'm a data scientist at Bandhan Bank in Kolkata. My projects focus on fraud scor
 
 | Project | Highlights |
 | --- | --- |
-| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Three agents plan queries, use read-only MCP tools, and check answers. In an offline check on a synthetic commerce database, tool outputs matched independently written SQL for 8 of 8 supported questions when given the expected arguments. |
+| [**Google ADK Multi-Agent Analyst**](https://github.com/sachin2967/google-adk-multi-agent-analyst) | Compared one agent with a three-agent workflow on 33 authored questions using a synthetic commerce database. Across two complete repeats, the single agent passed 57 of 66 trials. The three-agent workflow passed 50 of 65 scored trials with one provider error and used 1.89× the tokens per scored trial. |
 | [**LeetCode Knowledge System**](https://github.com/sachin2967/leetcode-knowledge-system) | Concept prerequisite graph, learner profiles, practice ranking checked on a small benchmark with supplied target concepts, and guarded Socratic hints. |
 | [Verdict AI](https://github.com/sachin2967/verdict-ai) | Educational retrieval-augmented Q&A over Indian legal texts using Flask, LangChain, FAISS, and Gemini. |
 
