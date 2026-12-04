@@ -49,6 +49,10 @@ I'm a data scientist at Bandhan Bank in Kolkata, where I work on credit-risk ana
 
 </details>
 
+## Professional training
+
+- **AWS Cloud Practitioner Essentials** · AWS Training & Certification · Completed December 4, 2026 · [Completion certificate (PDF)](https://github.com/sachin2967/sachin2967/blob/main/certificates/aws-cloud-practitioner-essentials.pdf)
+
 ## Toolkit
 
 **Languages:** Python, SQL, C++ · **ML:** scikit-learn, LightGBM, PyTorch, lifelines, Sentence-Transformers ·
